@@ -24,6 +24,12 @@ Stack: TypeScript, Next.js, React, NestJS, TypeORM, PostgreSQL, Stripe, Docker, 
 
 Stack: JavaScript, Scriptable.
 
+■ **Pixelsmith**: browser pixel art editor with keyboard drawing, undo/redo, PNG export and URL-based share links. An optional NestJS API with PostgreSQL saves artworks by id. Live demo on GitHub Pages.
+
+Stack: TypeScript, React 19, Vite, Canvas API, NestJS, TypeORM, PostgreSQL, Docker Compose, Vitest, Playwright, GitHub Actions.
+
+[Repository](https://github.com/ozzyonn1/pixel-art-editor) · [Live demo](https://ozzyonn1.github.io/pixel-art-editor/)
+
 ## Academic Projects
 
 Coursework and analysis projects from my studies.
